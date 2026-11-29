@@ -20,6 +20,7 @@ default_origins = [
     "http://127.0.0.1:3000",
     "http://localhost:8000",
     "http://127.0.0.1:8000",
+    "https://careervoice-ai.netlify.app",
 ]
 env_origins = [item.strip() for item in os.getenv("CORS_ORIGINS", "").split(",") if item.strip()]
 CORS_ORIGINS = list(set(default_origins + env_origins))

@@ -48,4 +48,5 @@ yarn-error.log*
 # OS generated files
 .DS_Store
 Thumbs.db
+*.zip
 Desktop.ini
