@@ -1,0 +1,425 @@
+[
+  {
+    "id": "cs50x",
+    "title": "CS50x: Introduction to Computer Science",
+    "provider": "Harvard University (edX)",
+    "url": "https://cs50.harvard.edu/x/",
+    "cost": "100% Free (Certificate Optional)",
+    "difficulty": "Beginner",
+    "duration": "10-12 Weeks",
+    "category": "Computer Science Foundations",
+    "description": "An introduction to the intellectual enterprises of computer science and the art of programming. Covers C, Python, SQL, HTML, CSS, JavaScript, and algorithmic thinking.",
+    "skills": [
+      "C",
+      "Python",
+      "SQL",
+      "Algorithms",
+      "Data Structures",
+      "Web Development"
+    ],
+    "best_for": [
+      "Complete beginners",
+      "Non-CS students",
+      "Foundational understanding"
+    ]
+  },
+  {
+    "id": "andrew-ng-ml",
+    "title": "Machine Learning Specialization",
+    "provider": "DeepLearning.AI & Stanford (Coursera)",
+    "url": "https://www.coursera.org/specializations/machine-learning-introduction",
+    "cost": "Free to Audit / Financial Aid Available",
+    "difficulty": "Beginner to Intermediate",
+    "duration": "3 Months",
+    "category": "Artificial Intelligence",
+    "description": "Taught by AI pioneer Andrew Ng. Covers supervised learning, logistic regression, neural networks, decision trees, recommender systems, and unsupervised learning.",
+    "skills": [
+      "Python",
+      "Supervised Learning",
+      "Neural Networks",
+      "Scikit-Learn",
+      "Linear Regression"
+    ],
+    "best_for": [
+      "Aspiring AI/ML Engineers",
+      "Data Scientists"
+    ]
+  },
+  {
+    "id": "deep-learning-spec",
+    "title": "Deep Learning Specialization",
+    "provider": "DeepLearning.AI (Coursera)",
+    "url": "https://www.coursera.org/specializations/deep-learning",
+    "cost": "Free to Audit",
+    "difficulty": "Intermediate",
+    "duration": "3-4 Months",
+    "category": "Artificial Intelligence",
+    "description": "Master deep learning fundamentals, build neural networks with TensorFlow/PyTorch, CNNs for computer vision, RNNs/Transformers for NLP, and hyperparameter tuning.",
+    "skills": [
+      "Deep Learning",
+      "PyTorch",
+      "TensorFlow",
+      "CNN",
+      "RNN",
+      "Transformers",
+      "Backpropagation"
+    ],
+    "best_for": [
+      "AI Engineers",
+      "Computer Vision Engineers",
+      "NLP Engineers"
+    ]
+  },
+  {
+    "id": "fast-ai",
+    "title": "Practical Deep Learning for Coders",
+    "provider": "Fast.ai",
+    "url": "https://course.fast.ai/",
+    "cost": "100% Free",
+    "difficulty": "Beginner to Intermediate",
+    "duration": "7 Weeks",
+    "category": "Artificial Intelligence",
+    "description": "A top-down practical course designed for coders with no advanced math prerequisite. Build state-of-the-art computer vision, NLP, and tabular models.",
+    "skills": [
+      "PyTorch",
+      "Fastai",
+      "Computer Vision",
+      "Deep Learning",
+      "Model Deployment"
+    ],
+    "best_for": [
+      "Hands-on practitioners",
+      "Software developers moving to AI"
+    ]
+  },
+  {
+    "id": "fcc-fullstack",
+    "title": "Full Stack Developer Curriculum",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/learn/",
+    "cost": "100% Free with Verified Certifications",
+    "difficulty": "Beginner to Intermediate",
+    "duration": "6 Months",
+    "category": "Full Stack Web Development",
+    "description": "Comprehensive interactive coding challenges and projects: Responsive Web Design, JavaScript Algorithms, Front End Libraries (React), Relational Databases, and Back End APIs.",
+    "skills": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Git"
+    ],
+    "best_for": [
+      "Self-taught developers",
+      "Portfolio building",
+      "Freshers"
+    ]
+  },
+  {
+    "id": "the-odin-project",
+    "title": "The Odin Project: Full Stack JavaScript & Ruby",
+    "provider": "The Odin Project Open Source",
+    "url": "https://www.theodinproject.com/",
+    "cost": "100% Free",
+    "difficulty": "Beginner to Advanced",
+    "duration": "6-9 Months",
+    "category": "Full Stack Web Development",
+    "description": "One of the highest-rated open curricula worldwide. Emphasizes real command-line workflows, Git, full stack project architecture, and authentic portfolio creation.",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "PostgreSQL",
+      "Git",
+      "Linux"
+    ],
+    "best_for": [
+      "Serious self-taught developers",
+      "Career switchers"
+    ]
+  },
+  {
+    "id": "fullstackopen",
+    "title": "Full Stack Open (Deep Dive into Modern Web Dev)",
+    "provider": "University of Helsinki",
+    "url": "https://fullstackopen.com/en/",
+    "cost": "100% Free",
+    "difficulty": "Intermediate",
+    "duration": "8-12 Weeks",
+    "category": "Full Stack Web Development",
+    "description": "Master React, Redux, Node.js, Express, REST APIs, GraphQL, TypeScript, React Native, and CI/CD pipelines with production-grade university standards.",
+    "skills": [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "GraphQL",
+      "Docker",
+      "CI/CD",
+      "Jest"
+    ],
+    "best_for": [
+      "Developers who know basic JS and want production expertise"
+    ]
+  },
+  {
+    "id": "neetcode-dsa",
+    "title": "NeetCode 150 & Algorithms Roadmap",
+    "provider": "NeetCode.io",
+    "url": "https://neetcode.io/roadmap",
+    "cost": "100% Free Video Explanations & Problem Maps",
+    "difficulty": "Beginner to Advanced",
+    "duration": "8-12 Weeks",
+    "category": "Data Structures & Algorithms",
+    "description": "Curated collection of the most critical algorithmic patterns needed for coding interviews: Arrays, Two Pointers, Sliding Window, Trees, Graphs, Dynamic Programming.",
+    "skills": [
+      "Data Structures",
+      "Algorithms",
+      "Big O Analysis",
+      "Coding Interviews",
+      "Problem Solving"
+    ],
+    "best_for": [
+      "Technical interview preparation",
+      "Campus placements",
+      "SDE roles"
+    ]
+  },
+  {
+    "id": "striver-sde",
+    "title": "Striver SDE Sheet & TakeUForward",
+    "provider": "Take U Forward",
+    "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+    "cost": "100% Free",
+    "difficulty": "Beginner to Advanced",
+    "duration": "3-4 Months",
+    "category": "Data Structures & Algorithms",
+    "description": "Complete step-by-step DSA roadmap from basic syntax to advanced graphs and dynamic programming, tailored for top software product engineering interviews.",
+    "skills": [
+      "C++",
+      "Java",
+      "Python",
+      "DSA",
+      "Competitive Programming",
+      "System Design Basics"
+    ],
+    "best_for": [
+      "Indian campus placements",
+      "Top tech product companies"
+    ]
+  },
+  {
+    "id": "aws-skill-builder",
+    "title": "AWS Cloud Practitioner & Solutions Architect Essentials",
+    "provider": "Amazon Web Services (AWS Skill Builder)",
+    "url": "https://explore.skillbuilder.aws/",
+    "cost": "Free Official Digital Training",
+    "difficulty": "Beginner",
+    "duration": "4-6 Weeks",
+    "category": "Cloud & DevOps",
+    "description": "Official Amazon training covering cloud computing fundamentals, AWS core services (EC2, S3, RDS, Lambda, VPC), security, architecture, and pricing models.",
+    "skills": [
+      "AWS",
+      "Cloud Computing",
+      "IAM",
+      "EC2",
+      "S3",
+      "Serverless",
+      "VPC"
+    ],
+    "best_for": [
+      "Cloud Engineers",
+      "DevOps Engineers",
+      "Solutions Architects"
+    ]
+  },
+  {
+    "id": "techworld-with-nana",
+    "title": "DevOps Bootcamp: Docker, Kubernetes & CI/CD",
+    "provider": "TechWorld with Nana",
+    "url": "https://www.youtube.com/c/TechWorldwithNana",
+    "cost": "100% Free on YouTube",
+    "difficulty": "Beginner to Intermediate",
+    "duration": "6 Weeks",
+    "category": "Cloud & DevOps",
+    "description": "Practical, beautifully explained video tutorials covering Docker containers, Kubernetes orchestration, Jenkins, GitLab CI, Terraform infrastructure as code.",
+    "skills": [
+      "Docker",
+      "Kubernetes",
+      "CI/CD",
+      "Linux",
+      "Terraform",
+      "Prometheus"
+    ],
+    "best_for": [
+      "DevOps Engineers",
+      "Backend Engineers moving to infrastructure"
+    ]
+  },
+  {
+    "id": "tryhackme",
+    "title": "Pre-Security & Complete Beginner Paths",
+    "provider": "TryHackMe",
+    "url": "https://tryhackme.com/path/outline/pre-security",
+    "cost": "Free Interactive Rooms (Paid Premium Optional)",
+    "difficulty": "Beginner",
+    "duration": "4-8 Weeks",
+    "category": "Cybersecurity",
+    "description": "Hands-on browser-based cybersecurity labs. Learn network fundamentals, web application security vulnerabilities (OWASP Top 10), Linux security, and defense fundamentals.",
+    "skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Web Exploitation",
+      "Nmap",
+      "Burp Suite"
+    ],
+    "best_for": [
+      "Cybersecurity Analysts",
+      "Ethical Hackers",
+      "SOC Analysts"
+    ]
+  },
+  {
+    "id": "portswigger-academy",
+    "title": "Web Security Academy",
+    "provider": "PortSwigger (Makers of Burp Suite)",
+    "url": "https://portswigger.net/web-security",
+    "cost": "100% Free",
+    "difficulty": "Intermediate to Advanced",
+    "duration": "Self-paced",
+    "category": "Cybersecurity",
+    "description": "The definitive free training resource for web security. Interactive labs demonstrating SQL injection, XSS, CSRF, SSRF, JWT vulnerabilities, and secure coding practices.",
+    "skills": [
+      "Application Security",
+      "Penetration Testing",
+      "Burp Suite",
+      "OWASP",
+      "Vulnerability Assessment"
+    ],
+    "best_for": [
+      "Application Security Engineers",
+      "Penetration Testers"
+    ]
+  },
+  {
+    "id": "google-data-analytics",
+    "title": "Google Data Analytics Professional Certificate",
+    "provider": "Google (Coursera)",
+    "url": "https://www.coursera.org/professional-certificates/google-data-analytics",
+    "cost": "Free to Audit / Financial Aid Available",
+    "difficulty": "Beginner",
+    "duration": "6 Months (10 hrs/week)",
+    "category": "Data Science & Analytics",
+    "description": "Gain in-demand skills to prepare for an entry-level data analyst role. Learn spreadsheets (Excel/Sheets), SQL databases, Tableau data visualization, and R programming.",
+    "skills": [
+      "Data Analysis",
+      "SQL",
+      "Tableau",
+      "R Programming",
+      "Spreadsheets",
+      "Data Cleaning"
+    ],
+    "best_for": [
+      "Data Analysts",
+      "Business Analysts",
+      "Beginners"
+    ]
+  },
+  {
+    "id": "kaggle-learn",
+    "title": "Kaggle Micro-Courses & Competitions",
+    "provider": "Kaggle",
+    "url": "https://www.kaggle.com/learn",
+    "cost": "100% Free with Certificates",
+    "difficulty": "Beginner to Intermediate",
+    "duration": "Self-paced (4-8 hours per module)",
+    "category": "Data Science & Analytics",
+    "description": "Bite-sized hands-on Python notebooks covering Python, Pandas data manipulation, Data Visualization, Machine Learning, Feature Engineering, and Deep Learning.",
+    "skills": [
+      "Python",
+      "Pandas",
+      "Matplotlib",
+      "Scikit-Learn",
+      "Feature Engineering"
+    ],
+    "best_for": [
+      "Data Scientists",
+      "Data Analysts",
+      "Hands-on Python learners"
+    ]
+  },
+  {
+    "id": "android-codelabs",
+    "title": "Android Basics with Compose",
+    "provider": "Google Android Developers",
+    "url": "https://developer.android.com/courses/android-basics-compose/course",
+    "cost": "100% Free Official Curriculum",
+    "difficulty": "Beginner",
+    "duration": "8-10 Weeks",
+    "category": "Mobile Development",
+    "description": "Build modern native Android apps using Kotlin and Jetpack Compose. Learn UI layouts, navigation, architecture patterns (MVVM), coroutines, and Room databases.",
+    "skills": [
+      "Kotlin",
+      "Jetpack Compose",
+      "Android Studio",
+      "MVVM",
+      "Coroutines",
+      "Room DB"
+    ],
+    "best_for": [
+      "Android Developers",
+      "Mobile App Developers"
+    ]
+  },
+  {
+    "id": "mdn-web-docs",
+    "title": "MDN Web Docs: Learn Web Development",
+    "provider": "Mozilla Developer Network",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn",
+    "cost": "100% Free Official Reference",
+    "difficulty": "Beginner to Advanced",
+    "duration": "Self-paced",
+    "category": "Full Stack Web Development",
+    "description": "The industry gold-standard documentation and learning pathway for HTML, CSS, JavaScript, Web APIs, Accessibility (a11y), and performance.",
+    "skills": [
+      "HTML5",
+      "CSS3",
+      "Modern JavaScript",
+      "DOM APIs",
+      "Accessibility"
+    ],
+    "best_for": [
+      "Frontend Developers",
+      "Reference for all web developers"
+    ]
+  },
+  {
+    "id": "system-design-primer",
+    "title": "The System Design Primer",
+    "provider": "Donne Martin (GitHub)",
+    "url": "https://github.com/donnemartin/system-design-primer",
+    "cost": "100% Free Open Source Guide",
+    "difficulty": "Intermediate to Advanced",
+    "duration": "4-8 Weeks",
+    "category": "Software Engineering",
+    "description": "Learn how to design large-scale distributed systems. Covers scalability, load balancers, caching, CDN, database sharding, CAP theorem, microservices, and interview questions.",
+    "skills": [
+      "System Design",
+      "Scalability",
+      "Microservices",
+      "Caching",
+      "Load Balancing",
+      "Databases"
+    ],
+    "best_for": [
+      "Backend Engineers",
+      "Senior Software Engineers",
+      "System Architects"
+    ]
+  }
+]
